@@ -126,7 +126,7 @@ export default function HomePage({ navigateTo }) {
   const seoConfig = {
     title: "Madison Holdings - Leading Business Solutions Provider in Malawi",
     description: "Professional cleaning, security, ICT, HR, education and FMCG services across Malawi. Trusted business solutions since 2007. Contact us today!",
-    keywords: "business solutions Malawi, cleaning services Malawi, security services Malawi, ICT solutions Malawi, HR services Malawi, Exploits University, Riverton Dairy, Aspen Cleaning, Aspen Security, Madison Recruitment",
+    keywords: "business solutions Malawi, security services Malawi, ICT solutions Malawi, HR services Malawi, Exploits University, Riverton Dairy, Aspen Cleaning, Aspen Security, Madison Recruitment",
     url: typeof window !== "undefined" ? window.location.href : "https://madisonholdings.mw",
     image: "https://madisonholdings.mw" + homeHero,
     canonical: "https://madisonholdings.mw",
@@ -160,11 +160,6 @@ export default function HomePage({ navigateTo }) {
         "https://twitter.com/madisongroup"
       ],
       makesOffer: [
-        {
-          "@type": "Service",
-          name: "Cleaning Services",
-          description: "Professional residential and commercial cleaning services"
-        },
         {
           "@type": "Service",
           name: "Security Services",
@@ -213,7 +208,7 @@ export default function HomePage({ navigateTo }) {
       openingHours: "Mo-Fr 08:00-17:00",
       areaServed: "Malawi",
       knowssAbout: [
-        "Cleaning Services",
+       
         "Security Services", 
         "ICT Solutions",
         "HR Services",
@@ -237,14 +232,7 @@ export default function HomePage({ navigateTo }) {
   // Data
   // =============================
   const subsidiaries = [
-    {
-      title: "Aspen Cleaning",
-      tag: "Cleaning Services",
-      description: "Professional residential and commercial cleaning in Malawi.",
-      image: cleaningImg,
-      url: "https://aspenmw.com",
-      stats: { clients: "250+", satisfaction: "98%" },
-    },
+    
     {
       title: "Aspen Security",
       tag: "Security Services", 
@@ -424,7 +412,7 @@ export default function HomePage({ navigateTo }) {
           <motion.div className="about-text" variants={itemVariants}>
             <h2 id="about-heading">About Madison Holdings Malawi</h2>
             <p>
-              Madison Group provides top-tier cleaning, security, HR, ICT and FMCG solutions 
+              Madison Group provides top-tier Recruitment,HR management, ICT services, security and FMCG solutions
               across Malawi. With over 15 years of experience, we are trusted by businesses nationwide.
             </p>
             <p>

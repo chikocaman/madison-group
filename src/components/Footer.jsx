@@ -212,21 +212,9 @@ export default function Footer({ navigateTo }) {
           <div className="footer-bottom-content">
             <p>&copy; {currentYear} Madison Holdings Limited. All rights reserved.</p>
             <p className="footer-tagline">
-              Made with <Heart size={14} className="heart-icon" /> in Malawi
+              Powered By Aspen ICT Solutions 
             </p>
-            <div className="footer-legal">
-              <a href="#" onClick={(e) => e.preventDefault()}>
-                Privacy Policy
-              </a>
-              <span>•</span>
-              <a href="#" onClick={(e) => e.preventDefault()}>
-                Terms of Service
-              </a>
-              <span>•</span>
-              <a href="#" onClick={(e) => e.preventDefault()}>
-                Cookie Policy
-              </a>
-            </div>
+            
           </div>
         </div>
       </footer>
